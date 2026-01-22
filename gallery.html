@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyes Home • Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<script>
+  const colors = [
+    "lightblue",
+    "lightgreen",
+    "lightpink",
+    "lavender",
+    "lightyellow"
+  ];
+
+  let index = 0;
+
+  document.getElementById("gallery-page").addEventListener("click", function () {
+    index = (index + 1) % colors.length;
+    document.body.style.backgroundColor = colors[index];
+  });
+</script>
+
+<body id="gallery-page">
+
+
+  <!--
+  FILE + LINK RULES (DO NOT IGNORE)
+  1) Filenames must be lowercase: index.html, about.html, gallery.html OR projects.html, contact.html
+  2) No spaces. No capitals. No renaming after you start.
+  3) If a link doesn’t work, check spelling FIRST.
+  4) Choose ONE navigation layout and use it on every page.
+  -->
+
+  <header>
+    <h1>Kye's Home</h1>
+     <p>Gallery</p>
+  </header>
+
+  <div class="layout">
+
+    <aside>
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <!-- Pick ONE and delete the other everywhere -->
+        <a href="gallery.html">Gallery</a>
+        <!-- <a href="projects.html">Projects</a> -->
+
+        <a href="contact.html">Contact</a>
+      </nav>
+    </aside>
+
+    <main>
+      <h2>My Project Gallery</h2>
+      <section>
+        <h3>My Projects</h3>
+      </section>
+
+      <!-- These are simple placeholders. In 5.4 we will style them into a grid. -->
+<section>
+  <h3>My Podcast</h3>
+  <p>
+    Guests Regret this was a comedic podcast where me and my friend interviewed our other friends.
+    In the podcast we had a set of questions involving personal and funny.
+    you can listen to the second episode (mine) below. 
+  </p>
+
+  <audio controls>
+    <source src="Guests_regret_this_Episode2_Kye.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</section>
+
+      
+      <section>
+        <h3>My action video</h3>
+        <p>This was a skit video where i impersonated a movie scene where the movie starts with the end clip.
+        It took about 3 hours to make and was decently hard to edit.this was very fun to make you can view this video below.  </p>
+
+
+ <video controls width="200">
+    <source src="Video.mp4" type="video/mp4">
+</video>
+
+
+</section>
+    
+        <section>
+        <h3>My Style Guide</h3>
+        <p>This was a creative project where i could express my style and be creative.
+          i enjoyed doing this project very much you may view this below. 
+        </p>
+      </section>
+     <img src="boii.jpg" alt="Style Guide" width="200">
+    </main>
+
+  </div>
+
+  <footer>
+    <p>© Kye Webb • DigiComm 10/11</p>
+  </footer>
+<section>
+  
+
+

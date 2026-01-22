@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyes Home • Home</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<script>
+  function closePopup() {
+    document.getElementById("popup").style.display = "none";
+  }
+</script>
+<body>
+
+  <!--
+  FILE + LINK RULES (DO NOT IGNORE)
+  1) Filenames must be lowercase: index.html, about.html, gallery.html OR projects.html, contact.html
+  2) No spaces. No capitals. No renaming after you start.
+  3) If a link doesn’t work, check spelling FIRST.
+  4) Choose ONE navigation layout and use it on every page.
+  -->
+
+  <header>
+    <!-- HEADER: shown at the top of every page -->
+    <h1>Kye's Home</h1>
+    <p>Home page</p>
+  </header>
+
+  <!-- LAYOUT WRAPPER: in Lesson 5.4 we will style this into columns -->
+  <div class="layout">
+
+    <aside>
+      <!-- SIDEBAR NAV: appears on every page -->
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <!-- Pick ONE and delete the other everywhere -->
+        <a href="gallery.html">Gallery</a>
+        <!-- <a href="projects.html">Projects</a> -->
+
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- OPTIONAL SIDEBAR NOTE -->
+      <p><strong></strong> </p>
+    </aside>
+
+    <div id="popup" class="popup">
+  <p>👋 Welcome to my website!</p>
+  <button onclick="closePopup()">Close</button>
+</div>
+<main>
+      <!-- MAIN: unique page content -->
+      <h2>Home</h2>
+
+      <section>
+        <h3>Welcome to my website</h3>
+        <p>This website is about me, my projects and facts about me. In this website you will also be able to see my contacts and how to reach me.</p>
+      </section>
+
+      <section>
+        <h3>Some things on this site include</h3>
+        <ul>
+          <li>who i am</li>
+          <li>Facts about me</li>
+          <li>Previous projects of mine</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+  <footer>
+    <!-- FOOTER: shown at the bottom of every page -->
+    <p>© KYE WEBB • DigiComm 10/11</p>
+  </footer>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"890e296de4ab443083747c565b7457a5","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<a href="index.html" class="active">Home</a>
+</body>
+</html>
